@@ -1,7 +1,6 @@
 @media(max-width: 1200px) {
     .container{
     width: 900px;
-    background-color: aqua;
     }
 
     header {
@@ -59,6 +58,22 @@
 .txt21 {
     font-size: 32px;
 }
+
+
+
+footer {
+    gap: 96px;
+}
+
+
+.left_footer {
+    gap: 43px;
+}
+
+
+.lg{
+    display: none;
+}
 }
 
 
@@ -68,10 +83,6 @@
     }
 
 
-    /* .logo {
-    width: 105px;
-    height: 45px;
-} */
 
 
 .txt2 {
@@ -124,6 +135,13 @@ header {
 
 .banner2{
     flex-direction: column;
+}
+
+
+
+.btn7 {
+    width: 100px;
+    height: 50px;
 }
 }
 
@@ -178,6 +196,14 @@ header {
 
 .grd_sistm {
     grid-template-columns: repeat(1,1fr);
+    gap: 20px;
+}
+
+
+.right_footer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
     gap: 20px;
 }
 }
@@ -326,5 +352,151 @@ header {
 
 .ul{
     display: none;
+}
+
+.ul2{
+    flex-direction: column;
+}
+}
+
+
+
+@media(max-width: 414px) {
+     .container{
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .txt_b{
+        display: none;
+    }
+    
+    .app{
+        display: none;
+    }
+
+    .rgh {
+   flex-direction: column;
+    gap: 10px;
+}
+
+
+.txt8 {
+    font-size: 31px;
+}
+
+.txt9 {
+    font-size: 11px;
+}
+
+.m {
+    width: 350px;
+    height: 98px;
+    gap: 20px;
+}
+
+
+.itm {
+    width: 341px;
+    height: 408px;
+    gap: 32px;
+}
+
+
+.txt5 {
+    font-size: 23px;
+}
+
+
+.btn1 {
+    width: 130px;
+    height: 50px;
+}
+
+.txt3 {
+    font-size: 23px;
+}
+
+
+.txt4 {
+    font-size: 23px;
+}
+
+
+.h_i {
+   flex-direction: column;
+    gap: 40px;
+}
+
+.small-img:nth-child(3){
+    display: none;
+}
+
+.small-img:nth-child(2){
+    display: none;
+}
+
+
+.com_l{
+    align-items: center;
+}
+
+
+
+.txt14 {
+    font-size: 30px;
+}
+
+
+.txt15 {
+    font-size: 12px;
+}
+
+
+.comp_in {
+    gap: 55px;
+}
+
+
+.btn3 {
+    width: 145px;
+    height: 61px;
+    font-size: 12px;
+}
+
+
+.btn4 {
+    width: 145px;
+    height: 61px;
+    font-size: 13px;
+}
+
+
+.txt18 {
+    font-size: 34px;
+}
+
+
+.btn_block {
+    display: flex;
+    gap: 10px;
+}
+
+.btn{
+    display: none;
+}
+
+
+
+.iphon{
+    display: flex;
+}
+
+.ul{
+    display: none;
+}
+
+.ul2{
+    flex-direction: column;
 }
 }
